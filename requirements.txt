@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-google-genai
+chromadb
+pypdf
+python-dotenv
+tqdm
+langchain-huggingface
+sentence-transformers
+langchain-chroma
+rank-bm25
+streamlit
